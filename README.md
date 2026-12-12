@@ -1,5 +1,9 @@
 # zendaya-fusion-equilibrium-challenge
 
+🚨 **NEW: methods report can be downloaded [here](./fusion_zenithon_zendaya_3page_report_final.pdf)** 🚨 
+
+--
+
 Reproduction package of team zenithon-zendaya (Christopher Beckham, Zara Ercan) for the Fusion Equilibrium Challenge Final
 (19 to 26 October 2026). It covers the two Final submissions under review:
 
